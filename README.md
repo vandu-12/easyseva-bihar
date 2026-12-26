@@ -1,6 +1,6 @@
 # EasySeva – Government Document Guide
 Not a government website. Seed data is **to be verified**.
-
+live website:https://easyseva-bihar.vercel.app/
 ## Local setup (Node 20.6+)
 1. `npm install`
 2. Create a free TiDB Cloud Starter cluster and open **Connect**.
