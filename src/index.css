@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@theme {
+  --font-sans: "Mukta", system-ui, sans-serif;
+  --color-ink: #172554;
+  --color-sun: #f59e0b;
+  --color-paper: #fffaf0;
+}
+body { @apply bg-paper text-slate-800 text-lg; }
+:focus-visible { outline: 3px solid var(--color-sun); outline-offset: 2px; }
+.card { @apply rounded-3xl bg-white p-5 shadow-sm ring-1 ring-slate-200; }
+.btn { @apply inline-block w-full md:w-auto cursor-pointer rounded-full bg-ink px-7 py-3 text-center font-bold text-white transition hover:bg-blue-800 disabled:opacity-60; }
+
+/* Dark mode */
+.dark { color-scheme: dark; }
+.dark body { background: #0b1120; color: #e2e8f0; }
+.dark .card { background: #1e293b; --tw-ring-color: #334155; }
+.dark main .text-ink:not(.bg-sun) { color: #bfdbfe; }
+.dark main .text-slate-500 { color: #94a3b8; }
+.dark main input[type="search"], .dark textarea { background: #1e293b; color: #f1f5f9; }
+.dark main label:hover { background: #334155; }
+.dark .btn { background: #2563eb; }
+.dark footer { background: #1e293b; }
